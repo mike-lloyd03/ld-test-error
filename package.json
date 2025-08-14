@@ -1,0 +1,43 @@
+{
+  "name": "ld-test-error",
+  "version": "0.1.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+    "tauri": "tauri"
+  },
+  "license": "MIT",
+	"dependencies": {
+		"@mnlphlp/plugin-blec": "^0.5.3",
+		"@tauri-apps/api": "^2.7.0",
+		"@tauri-apps/plugin-geolocation": "~2.2.5",
+		"@tauri-apps/plugin-log": "~2.6.0",
+		"@tauri-apps/plugin-opener": "^2.4.0"
+	},
+	"devDependencies": {
+		"@lucide/svelte": "^0.511.0",
+		"@sveltejs/adapter-static": "^3.0.8",
+		"@sveltejs/kit": "^2.27.0",
+		"@sveltejs/vite-plugin-svelte": "^5.1.1",
+		"@tailwindcss/vite": "^4.1.11",
+		"@tauri-apps/cli": "^2.7.1",
+		"@types/luxon": "^3.7.1",
+		"clsx": "^2.1.1",
+		"luxon": "^3.7.1",
+		"prettier": "^3.6.2",
+		"prettier-plugin-svelte": "^3.4.0",
+		"svelte": "^5.37.1",
+		"svelte-check": "^4.3.0",
+		"tailwind-merge": "^3.3.1",
+		"tailwind-variants": "^1.0.0",
+		"tailwindcss": "^4.1.11",
+		"typescript": "~5.6.3",
+		"typescript-svelte-plugin": "^0.3.49",
+		"vite": "^6.3.5"
+	}
+}
